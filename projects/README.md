@@ -16,12 +16,12 @@ Registered Projects as well as the process for modifying this document.
 
 ## **2. Current Projects**
 
-| Project      | Scope                                        |
-| :------      | :----                                        |
-| Core Model   | OME-XML, OME-TIFF, OME Data Model            |
-| Bio-Formats  | Format Reader support, Metadata completeness |
-| OMERO.server | API stability, Microservices, Integrations   |
-| OMERO.web    | Plugin ecosystem, Usability                  |
+| Project      | Scope                                        | Charter                         | Roster                         |
+| :------      | :----                                        | :------                         | :-----                         |
+| Core Model   | OME-XML, OME-TIFF, OME Data Model            |                                 |                                |
+| Bio-Formats  | Format Reader support, Metadata completeness | [Link](./bio-formats/charter/)  | [Link](./bio-formats/roster/)  |
+| OMERO.server | API stability, Microservices, Integrations   | [Link](./omero-server/charter/) | [Link](./omero-server/roster/) |
+| OMERO.web    | Plugin ecosystem, Usability                  | [Link](./omero-web/charter/)    | [Link](./omero-web/roster/)    |
 | IDR          | Reference datasets, Curation workflows       |
 | NGFF         | RFC process, Format standardization          |
 
