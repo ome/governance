@@ -4,9 +4,9 @@ permalink: /governance/projects/omero-web/roster/
 description: Roster for OME OMERO.web
 ---
 
-# **OME OMERO.web — Roster**
+# Roster for OMERO.web
 
-## **1. Overview**
+## 1. Overview
 
 The OME OMERO.web is a recognized part of the OME ecosystem,
 responsible for providing a web-based client and plugin infrastructure.
@@ -18,9 +18,9 @@ Participation in this roster reflects **sustained and substantial
 contributions** aligned with the goals of the project and the broader OME
 mission.
 
-## **2. Scope of the Project**
+## 2. Scope of the Project
 
-- **Primary focus:** OMERO.web provides a web-based client, plugin infrastructure, 
+- **Primary focus:** OMERO.web provides a web-based client, plugin infrastructure,
     certain plugins, and corresponding Docker images.
 - **Key responsibilities:**
   - Provide user and data management functionality through a web-based client
@@ -30,14 +30,14 @@ mission.
 - **Out of scope:**
   - Support or maintenance of third-party or legacy plugins
 
-## **3. Roles and Responsibilities**
+## 3. Roles and Responsibilities
 
 Roles within the project are aligned with the GitHub permissions model and
 reflect increasing levels of responsibility and trust. Assignment of roles is
 based on **sustained and substantial contributions**, as well as demonstrated
 reliability in supporting the project.
 
-  ### **3.1 Core Dev**
+### 3.1 Core Dev
 
 Individuals with *Triage* access actively contribute to the codebase and project materials by:
 
@@ -59,7 +59,7 @@ This role reflects consistent contribution and familiarity with project practice
 - [Will Moore (University of Dundee)](https://github.com/will-moore)
 - [Petr Walczysko (University of Dundee)](https://github.com/pwalczysko)
 
-  ### **3.2 Maintainer**
+### 3.2 Maintainer
 
 Individuals with the *Write*/*Maintain* role are responsible for the ongoing
 development and direction of the project. This includes:
@@ -77,7 +77,7 @@ sustained engagement and stewardship of the project.
 - [Sébastien Besson (Glencoe Software)](https://github.com/sbesson)
 - [Andreas Knab (Glencoe Software)](https://github.com/knabar)
 
-  ### **3.3 Admin**
+### 3.3 Admin
 
 Administrative authority should reflect responsibility for the long-term
 success and sustainability of the project. Individuals with *Admin* access
@@ -103,7 +103,7 @@ should be documented by the project and reflected in its roster.
 - [Jean-Marie Burel (University of Dundee)](https://github.com/jburel)
 - [Andreas Knab (Glencoe Software)](https://github.com/knabar)
 
-## **4. Membership Expectations**
+## 4. Membership Expectations
 
 Membership in the roles outlined above is open to individuals who wish to contribute. Becoming part of the roster (e.g. Contributor or Maintainer) is based on:
 
@@ -121,7 +121,7 @@ To ensure continued progress:
 - Individuals who become inactive may be moved to an inactive or alumni status
 - Responsibilities may be reassigned as needed to maintain momentum
 
-## **5. Decision-Making**
+## 5. Decision-Making
 
 Decisions within the project are made through:
 
@@ -130,7 +130,7 @@ Decisions within the project are made through:
 
 Maintainers are responsible for ensuring that decisions are made in a timely and transparent manner.
 
-## **6. Relationship to OME Governance**
+## 6. Relationship to OME Governance
 
 The OME OMERO.web operates as an OME Recognized Project (ORP) and aligns with the broader governance framework.
 
@@ -138,7 +138,7 @@ The OME OMERO.web operates as an OME Recognized Project (ORP) and aligns with th
 - Coordination with the OMG occurs as needed
 - The project follows shared principles for openness, contribution, and sustainability
 
-## **7. Maintenance of This Document**
+## 7. Maintenance of This Document
 
 This roster is maintained by the project Maintainers and updated as needed to reflect:
 
@@ -152,4 +152,5 @@ This roster is maintained by the project Maintainers and updated as needed to re
 | April 2026      | Original template draft             |
 | June 2026       | Refinement of template after review |
 | July 2026       | Original OMERO.web draft            |
+| December 2026   | Edits for publication               |
 |                 |                                     |

@@ -1,6 +1,6 @@
-# **OME [Subproject Name] — Roster**
+# Charter for [Subproject Name]
 
-## **1. Overview**
+## 1. Overview
 
 The OME [Subproject Name] is a recognized part of the OME ecosystem,
 responsible for \[brief description of scope: e.g. specification development,
@@ -13,7 +13,7 @@ Participation in this roster reflects **sustained and substantial
 contributions** aligned with the goals of the project and the broader OME
 mission.
 
-## **2. Scope of the Project**
+## 2. Scope of the Project
 
 - **Primary focus:** [1–2 lines]
 - **Key responsibilities:**
@@ -23,14 +23,14 @@ mission.
 - **Out of scope (if needed):**
   - [Clarify boundaries to avoid ambiguity]
 
-## **3. Roles and Responsibilities**
+## 3. Roles and Responsibilities
 
 Roles within the project are aligned with the GitHub permissions model and
 reflect increasing levels of responsibility and trust. Assignment of roles is
 based on **sustained and substantial contributions**, as well as demonstrated
 reliability in supporting the project.
 
-### **3.1 Steward (triage rights)**
+### 3.1 Steward (triage rights)
 
 Individuals with the *Triage* role support the organization and flow of
 contributions by:
@@ -47,7 +47,7 @@ This role is often an entry point for deeper involvement in project maintenance.
 
 - Name (Affiliation)
 
-  ### **3.2 Core Dev (commit rights)**
+### 3.2 Core Dev (commit rights)
 
 Individuals with *Write* access actively contribute to the codebase and project materials by:
 
@@ -63,7 +63,7 @@ This role reflects consistent contribution and familiarity with project practice
 
 - ## Name (Affiliation)
 
-  ### **3.3 Maintainer**
+### 3.3 Maintainer
 
 Individuals with the *Maintain* role are responsible for the ongoing
 development and direction of the project. This includes:
@@ -82,7 +82,7 @@ sustained engagement and stewardship of the project.
 
 - ## Name (Affiliation)
 
-  ### **3.4 Admin**
+### 3.4 Admin
 
 Administrative authority should reflect responsibility for the long-term
 success and sustainability of the project. Individuals with *Admin* access
@@ -107,7 +107,7 @@ should be documented by the project and reflected in its roster.
 - Name (Affiliation)
 -
 
-## **4. Membership Expectations**
+## 4. Membership Expectations
 
 Membership in the roles outlined above is open to individuals who wish to contribute. Becoming part of the roster (e.g. Contributor or Maintainer) is based on:
 
@@ -125,7 +125,7 @@ To ensure continued progress:
 - Individuals who become inactive may be moved to an inactive or alumni status
 - Responsibilities may be reassigned as needed to maintain momentum
 
-## **5. Decision-Making**
+## 5. Decision-Making
 
 Decisions within the project are made through:
 
@@ -134,7 +134,7 @@ Decisions within the project are made through:
 
 Maintainers are responsible for ensuring that decisions are made in a timely and transparent manner.
 
-## **6. Relationship to OME Governance**
+## 6. Relationship to OME Governance
 
 The OME [Subproject Name] operates as an OME Recognized Project (ORP) and aligns with the broader governance framework.
 
@@ -142,7 +142,7 @@ The OME [Subproject Name] operates as an OME Recognized Project (ORP) and aligns
 - Coordination with the OMG occurs as needed
 - The project follows shared principles for openness, contribution, and sustainability
 
-## **7. Maintenance of This Document**
+## 7. Maintenance of This Document
 
 This roster is maintained by the project Maintainers and updated as needed to reflect:
 
