@@ -143,18 +143,18 @@ requested change or the absence of a review blocks a proposed change.
 Code and documentation in the scope of the OMERO.server project are divided into the
 following public repositories within the `ome` organization:
 
-- https://github.com/ome/omero-model
-- https://github.com/ome/omero-common
-- https://github.com/ome/omero-romio
-- https://github.com/ome/omero-renderer
-- https://github.com/ome/omero-server
-- https://github.com/ome/omero-blitz
-- https://github.com/ome/omero-gateway-java
-- https://github.com/ome/omero-py
-- https://github.com/ome/omero-scripts
-- https://github.com/ome/openmicroscopy
-- https://github.com/ome/omero-server-docker
-- https://github.com/ome/omero-documentation
+- <https://github.com/ome/omero-model>
+- <https://github.com/ome/omero-common>
+- <https://github.com/ome/omero-romio>
+- <https://github.com/ome/omero-renderer>
+- <https://github.com/ome/omero-server>
+- <https://github.com/ome/omero-blitz>
+- <https://github.com/ome/omero-gateway-java>
+- <https://github.com/ome/omero-py>
+- <https://github.com/ome/omero-scripts>
+- <https://github.com/ome/openmicroscopy>
+- <https://github.com/ome/omero-server-docker>
+- <https://github.com/ome/omero-documentation>
 
 ### **Release Processes**
 

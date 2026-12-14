@@ -146,16 +146,16 @@ requested change or the absence of a review blocks a proposed change.
 Code and documentation in the scope of the Bio-Formats project are divided into the
 following public repositories within the `ome` organization:
 
-- https://github.com/ome/bioformats
-- https://github.com/ome/bio-formats-documentation
-- https://github.com/ome/bio-formats-examples
-- https://github.com/ome/ome-codecs
-- https://github.com/ome/ome-common-java
-- https://github.com/ome/ome-jai
-- https://github.com/ome/ome-mdbtools
-- https://github.com/ome/ome-metakit
-- https://github.com/ome/ome-poi
-- https://github.com/ome/ome-stubs
+- <https://github.com/ome/bioformats>
+- <https://github.com/ome/bio-formats-documentation>
+- <https://github.com/ome/bio-formats-examples>
+- <https://github.com/ome/ome-codecs>
+- <https://github.com/ome/ome-common-java>
+- <https://github.com/ome/ome-jai>
+- <https://github.com/ome/ome-mdbtools>
+- <https://github.com/ome/ome-metakit>
+- <https://github.com/ome/ome-poi>
+- <https://github.com/ome/ome-stubs>
 
 Open pull requests and milestones across all of these repositories are typically evaluated
 on a monthly basis, at the above-referenced meeting of the Core Model, Bio-Formats, and NGFF ORP teams.
