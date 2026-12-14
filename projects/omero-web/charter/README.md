@@ -4,8 +4,6 @@ permalink: /governance/projects/omero-web/charter/
 description: Charter for OME OMERO.web
 ---
 
-# Charter for OMERO.web
-
 ## **Overview**
 
 This document formalizes the default governance for the OMERO.web OME
@@ -14,6 +12,19 @@ self-governing process, akin to the Apache model. The primary goal is to
 empower developers, streamline the development process, and maintain the
 project's stability and continuity while adhering to the overarching principles
 of the overall OME Project.
+
+## Scope of the Project
+
+- **Primary focus:** OMERO.web provides a web-based client, plugin infrastructure,
+    certain plugins, and corresponding Docker images.
+- **Key responsibilities:**
+  - Provide user and data management functionality through a web-based client
+  - Maintain a consistent plugin infrastructure
+  - Develop and maintain certain plugins
+  - Maintaining corresponding Docker images, examples, and/or documentation
+- **Out of scope:**
+  - Support or maintenance of third-party or legacy plugins
+
 
 ## **Roles and Responsibilities**
 
@@ -72,7 +83,7 @@ Management Committee (PMC) in an Apache-governed project.
 
 The Chair's role is to act as a
 coordinator and facilitator for the group's activities and discussions. The
-Chair holds no additional authority over other PSC members. 
+Chair holds no additional authority over other PSC members.
 
 The current Chair is [Andreas Knab (Glencoe Software)](https://github.com/knabar).
 The Chair role may be temporarily passed to anyone else on the PSC due to extended absence,
@@ -83,8 +94,8 @@ or, if that is not possible, directive from the OMG.
 
 Decisions should be made in accordance with the mission and values of the OME
 Project. Decisions are primarily made through consensus-seeking as described below,
-and are discussed as publicly as possible. Decisions may impact other ORPs 
-(for example, OMERO server or core plugins). 
+and are discussed as publicly as possible. Decisions may impact other ORPs
+(for example, OMERO server or core plugins).
 When making decisions that impact other ORPs, all
 reasonable effort should be made to work with the PSC and/or maintainers of those ORPs
 to reach a mutually agreeable decision.

@@ -1,4 +1,8 @@
-# Charter for OME-Zarr-Py
+---
+title: OME-Zarr-Py charter
+permalink: /governance/projects/ome-zarr-py/charter/
+description: Charter for OME-Zarr-Py
+---
 
 ## Overview
 
@@ -22,6 +26,24 @@ progress, ensure alignment with the **NGFF Specification**, and address any
 gaps or challenges in achieving this goal.
 
 ---
+
+## Scope
+
+**OME-Zarr-Py** is responsible for developing and
+maintaining tools and libraries that support the **NGFF Specification**. This
+includes:
+
+- **Key Responsibilities:**
+  - Developing and maintaining the [`ome-zarr-py`](https://github.com/ome-zarr-py/ome-zarr-py/) library for reading, writing, and manipulating OME-Zarr files.
+  - Developing and maintaining the [`ome-zarr-models-py`](https://github.com/ome-zarr-py/ome-zarr-models-py/) library for validating and working with OME-Zarr metadata models.
+  - Developing and maintaining the [`napari-ome-zarr`](https://github.com/ome-zarr-py/napari-ome-zarr/) plugin for visualizing OME-Zarr files in the **napari** image viewer.
+  - Ensuring compatibility and interoperability with the **NGFF Specification** and OME standards.
+  - Maintaining documentation, examples, and tutorials for users and developers.
+  - Managing the distribution of release artifacts and Docker images (where applicable) through centralized packaging hubs.
+
+- **Out of Scope:**
+  - Extensions or tools that do not directly relate to the **NGFF Specification** or its ecosystem.
+  - Core infrastructure or tools maintained by other **NGFF** or OME teams (e.g., Bio-Formats, OMERO.server).
 
 ## Roles and Responsibilities
 

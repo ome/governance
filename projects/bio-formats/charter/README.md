@@ -4,8 +4,6 @@ permalink: /governance/projects/bio-formats/charter/
 description: Charter for OME Bio-Formats
 ---
 
-# Charter for OME Bio-Formats
-
 ## **Overview**
 
 This document formalizes the governance for the Bio-Formats OME
@@ -14,6 +12,20 @@ self-governing process, akin to the Apache model. The primary goal is to
 empower developers, streamline the development process, and maintain the
 project's stability and continuity while adhering to the overarching principles
 of the overall OME Project.
+
+## Scope of the Project
+
+- **Primary focus:** Bio-Formats is primarily a library to read and write images and metadata in open and proprietary scientific image file formats.
+- **Key responsibilities:**
+  - Providing functionality reading images and metadata from many image file formats, based on the OME model
+  - Providing functionality to write images and metadata to select open image file formats, including but not limited to OME-TIFF
+  - Where appropriate, maintaining plugins, examples, and/or documentation to allow Bio-Formats to be used within other open source software packages.
+- **Out of scope (if needed):**
+  - Image processing or analysis
+  - Image visualization, other than a simple command-line viewer and plugins to facilitate using Bio-Formats in existing visualization tools
+  - Writing data to proprietary file formats
+  - Reading data from non-scientific file formats
+  - Reading data that is not, or cannot be represented as, an image
 
 ## **Roles and Responsibilities**
 

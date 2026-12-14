@@ -1,6 +1,10 @@
-# Roster for OME-Zarr-Py
+---
+title: OME-Zarr-Py roster
+permalink: /governance/projects/ome-zarr-py/roster/
+description: Roster for OME-Zarr-Py
+---
 
-## 1. Overview
+## Overview
 
 **OME-Zarr-Py** of the **NGFF (Next-Generation File Formats)
 Project** is a unified effort to develop and maintain software libraries,
@@ -15,36 +19,14 @@ OME mission.
 
 ---
 
-## 2. Scope of the Implementations
-
-### Primary Focus
-
-**OME-Zarr-Py** is responsible for developing and
-maintaining tools and libraries that support the **NGFF Specification**. This
-includes:
-
-- **Key Responsibilities:**
-  - Developing and maintaining the [`ome-zarr-py`](https://github.com/ome-zarr-py/ome-zarr-py/) library for reading, writing, and manipulating OME-Zarr files.
-  - Developing and maintaining the [`ome-zarr-models-py`](https://github.com/ome-zarr-py/ome-zarr-models-py/) library for validating and working with OME-Zarr metadata models.
-  - Developing and maintaining the [`napari-ome-zarr`](https://github.com/ome-zarr-py/napari-ome-zarr/) plugin for visualizing OME-Zarr files in the **napari** image viewer.
-  - Ensuring compatibility and interoperability with the **NGFF Specification** and OME standards.
-  - Maintaining documentation, examples, and tutorials for users and developers.
-  - Managing the distribution of release artifacts and Docker images (where applicable) through centralized packaging hubs.
-
-- **Out of Scope:**
-  - Extensions or tools that do not directly relate to the **NGFF Specification** or its ecosystem.
-  - Core infrastructure or tools maintained by other **NGFF** or OME teams (e.g., Bio-Formats, OMERO.server).
-
----
-
-## 3. Roles and Responsibilities
+## Roles and Responsibilities
 
 Roles within **OME-Zarr-Py** are aligned with the GitHub
 permissions model and reflect increasing levels of responsibility and trust.
 Assignment of roles is based on **sustained and substantial contributions**, as
 well as demonstrated reliability in supporting the project.
 
-### 3.1 Core Dev
+### Core Dev
 
 Individuals with the *Core Dev* role support the organization and flow of
 contributions by:
@@ -58,7 +40,7 @@ contributions by:
 
 This role reflects consistent contribution and familiarity with project practices.
 
-### 3.2 Maintainer
+### Maintainer
 
 Individuals with the *Maintain* role are responsible for the ongoing
 development and direction of **OME-Zarr-Py**. This includes:
@@ -71,7 +53,7 @@ development and direction of **OME-Zarr-Py**. This includes:
 This role corresponds to a **maintainer-level responsibility**, requiring
 sustained engagement and stewardship of the project.
 
-### 3.3 Admin
+### Admin
 
 Administrative authority reflects responsibility for the long-term success and
 sustainability of **OME-Zarr-Py**. Individuals with *Admin*
@@ -96,7 +78,7 @@ coordination, or institutional commitments.
 
 ---
 
-## 3.4 Current Roster
+## Current Roster
 
 ### Subgroups
 
@@ -122,7 +104,7 @@ along with their respective responsibilities and governance structure.
 
 ---
 
-## 4. Membership Expectations
+## Membership Expectations
 
 Membership in the roles outlined above is open to individuals who wish to
 contribute. Becoming part of the roster (e.g., Core Dev or Maintainer) is based
@@ -142,7 +124,7 @@ To ensure continued progress:
 
 ---
 
-## 5. Expansion of Governed Repositories
+## Expansion of Governed Repositories
 
 As the NGFF Project grows, additional repositories or projects may be brought
 under the governance of this charter. When new projects are added:
@@ -162,7 +144,7 @@ under the governance of this charter. When new projects are added:
 This approach ensures that new projects integrate smoothly into **OME-Zarr-Py**
 implementations while preserving their existing momentum and expertise.
 
-## 6. Maintenance of This Document
+## Maintenance of This Document
 
 This roster is maintained by the project Maintainers and updated as needed to reflect:
 - Changes in participation.

@@ -4,8 +4,6 @@ permalink: /governance/projects/omero-server/charter/
 description: Charter for OME OMERO.server
 ---
 
-# Charter for OMERO.server
-
 ## **Overview**
 
 This document formalizes the default governance for the OMERO.server OME
@@ -14,6 +12,18 @@ self-governing process, akin to the Apache model. The primary goal is to
 empower developers, streamline the development process, and maintain the
 project's stability and continuity while adhering to the overarching principles
 of the overall OME Project.
+
+## Scope of the Project
+
+ **Primary focus:** OMERO.server is an application for managing scientific data in a secure central repository
+- **Key responsibilities:**
+  - Define a database schema derived from the OME data model for storing imaging metadata
+  - Maintain and implement a permission model controlling access to the data
+  - Expose an open-source API allowing clients such as OMERO.web to connect and interact with the server
+  - Manage the distribution of release artifacts and Docker images
+  - Maintain a reference documentation covering the installation of the application and the usage of the API
+- **Out of scope:**
+  - OMERO.server extensions such as micro-services
 
 ## **Roles and Responsibilities**
 
@@ -53,7 +63,7 @@ Management Committee (PMC) in an Apache-governed project.
 
 - Function: The PSC have administrative rights and make decisions, such as
   accepting or rejecting pull requests, and managing administrative actions
-  within the project's repositories (e.g. adding/removing members). 
+  within the project's repositories (e.g. adding/removing members).
 - Authority: The PSC is self-governing and its membership is not overseen by
   the OME Management Group (OMG).
 - Membership is Merit-Based: Any contributor is eligible to join the PSC.
