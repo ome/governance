@@ -22,8 +22,9 @@ Registered Projects as well as the process for modifying this document.
 | Bio-Formats  | Format Reader support, Metadata completeness | [Link](./bio-formats/charter/)  | [Link](./bio-formats/roster/)  |
 | OMERO.server | API stability, Microservices, Integrations   | [Link](./omero-server/charter/) | [Link](./omero-server/roster/) |
 | OMERO.web    | Plugin ecosystem, Usability                  | [Link](./omero-web/charter/)    | [Link](./omero-web/roster/)    |
-| IDR          | Reference datasets, Curation workflows       |
-| NGFF         | RFC process, Format standardization & Implementations |
+| IDR          | Reference datasets, Curation workflows       |                                 |                                |
+| NGFF         | RFC process, Format standardization          |                                 |                                |
+| OME-Zarr-Py  | Python implementation of NGFF                | [Link](./ome-zarr-py/charter/)  | [Link](./ome-zarr-py/roster/)  |
 
 ## **3. Roles and Responsibilities**
 
@@ -48,10 +49,9 @@ evolution of the OME ecosystem. Changes to the list of Registered Projects
 shall be made in accordance with the decision-making procedures defined by the
 OMG Charter.
 
-| Version history |                     |
-| :-------------- | :------------------ |
-| Date            | Description         |
-| April 2026      | Original proposal   |
-| June 2026       | Update after review |
-|                 |                     |
-|                 |                     |
+| Version history |                         |
+| :-------------- | :---------------------- |
+| Date            | Description             |
+| April 2026      | Original proposal       |
+| June 2026       | Update after review     |
+| Dec 2026        | Publish active charters |
