@@ -5,10 +5,8 @@
 The OME [Subproject Name] is a recognized part of the OME ecosystem,
 responsible for \[brief description of scope: e.g. specification development,
 software libraries, infrastructure, etc.\].
-
 This document records the current roster of individuals contributing to and
 maintaining the project, along with their roles and responsibilities.
-
 Participation in this roster reflects **sustained and substantial
 contributions** aligned with the goals of the project and the broader OME
 mission.

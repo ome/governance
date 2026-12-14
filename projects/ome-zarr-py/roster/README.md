@@ -12,7 +12,6 @@ tools, and applications that enable the adoption and use of the **NGFF
 Specification**. This roster documents the current contributors and maintainers
 of **OME-Zarr-Py**, along with their roles and
 responsibilities.
-
 Participation in this roster reflects **sustained and substantial
 contributions** aligned with the goals of the **NGFF Project** and the broader
 OME mission.

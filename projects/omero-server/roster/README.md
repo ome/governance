@@ -8,10 +8,8 @@ description: Roster for OME OMERO.server
 
 The OME OMERO.server is a recognized part of the OME ecosystem,
 responsible for managing scientific data, primarily imaging.
-
 This document records the current roster of individuals contributing to and
 maintaining the project, along with their roles and responsibilities.
-
 Participation in this roster reflects **sustained and substantial
 contributions** aligned with the goals of the project and the broader OME
 mission.
