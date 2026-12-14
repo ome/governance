@@ -1,12 +1,12 @@
-# Roster for ome-zarr-py
+# Roster for OME-Zarr-Py
 
 ## 1. Overview
 
-The **OME-owned implementations** of the **NGFF (Next-Generation File Formats)
-Project** are a unified effort to develop and maintain software libraries,
+**OME-Zarr-Py** of the **NGFF (Next-Generation File Formats)
+Project** is a unified effort to develop and maintain software libraries,
 tools, and applications that enable the adoption and use of the **NGFF
 Specification**. This roster documents the current contributors and maintainers
-of the **OME-owned implementations**, along with their roles and
+of **OME-Zarr-Py**, along with their roles and
 responsibilities.
 
 Participation in this roster reflects **sustained and substantial
@@ -19,14 +19,14 @@ OME mission.
 
 ### Primary Focus
 
-The **OME-owned implementations** are responsible for developing and
+**OME-Zarr-Py** is responsible for developing and
 maintaining tools and libraries that support the **NGFF Specification**. This
 includes:
 
 - **Key Responsibilities:**
-  - Developing and maintaining the [`ome-zarr-py`](https://github.com/ome/ome-zarr-py/) library for reading, writing, and manipulating OME-Zarr files.
-  - Developing and maintaining the [`ome-zarr-models-py`](https://github.com/ome-zarr-models/ome-zarr-models-py/) library for validating and working with OME-Zarr metadata models.
-  - Developing and maintaining the [`napari-ome-zarr`](https://github.com/ome/napari-ome-zarr/) plugin for visualizing OME-Zarr files in the **napari** image viewer.
+  - Developing and maintaining the [`ome-zarr-py`](https://github.com/ome-zarr-py/ome-zarr-py/) library for reading, writing, and manipulating OME-Zarr files.
+  - Developing and maintaining the [`ome-zarr-models-py`](https://github.com/ome-zarr-py/ome-zarr-models-py/) library for validating and working with OME-Zarr metadata models.
+  - Developing and maintaining the [`napari-ome-zarr`](https://github.com/ome-zarr-py/napari-ome-zarr/) plugin for visualizing OME-Zarr files in the **napari** image viewer.
   - Ensuring compatibility and interoperability with the **NGFF Specification** and OME standards.
   - Maintaining documentation, examples, and tutorials for users and developers.
   - Managing the distribution of release artifacts and Docker images (where applicable) through centralized packaging hubs.
@@ -39,7 +39,7 @@ includes:
 
 ## 3. Roles and Responsibilities
 
-Roles within the **OME-owned implementations** are aligned with the GitHub
+Roles within **OME-Zarr-Py** are aligned with the GitHub
 permissions model and reflect increasing levels of responsibility and trust.
 Assignment of roles is based on **sustained and substantial contributions**, as
 well as demonstrated reliability in supporting the project.
@@ -61,7 +61,7 @@ This role reflects consistent contribution and familiarity with project practice
 ### 3.2 Maintainer
 
 Individuals with the *Maintain* role are responsible for the ongoing
-development and direction of the **OME-owned implementations**. This includes:
+development and direction of **OME-Zarr-Py**. This includes:
 
 - Reviewing and merging pull requests.
 - Guiding technical direction and roadmap.
@@ -74,7 +74,7 @@ sustained engagement and stewardship of the project.
 ### 3.3 Admin
 
 Administrative authority reflects responsibility for the long-term success and
-sustainability of the **OME-owned implementations**. Individuals with *Admin*
+sustainability of **OME-Zarr-Py**. Individuals with *Admin*
 access provide structural and operational support for the repositories and
 project. This includes:
 
@@ -101,7 +101,7 @@ coordination, or institutional commitments.
 ### Subgroups
 
 The following table summarizes the current roster of contributors and
-maintainers for the **OME-owned implementations** of the **NGFF Project**,
+maintainers for **OME-Zarr-Py** of the **NGFF Project**,
 organized by subgroup.
 
 | Role                   | OME-Zarr in Python                                                                                                                                         |
@@ -116,9 +116,9 @@ along with their respective responsibilities and governance structure.
 
 | Repository                                                                   | Governance      |
 | :-----------                                                                 | :------         |
-| [ome-zarr-py](https://github.com/ome/ome-zarr-py/)                           | All (see above) |
-| [ome-zarr-models-py](https://github.com/ome-zarr-models/ome-zarr-models-py/) | All (see above) |
-| [napari-ome-zarr](https://github.com/ome/napari-ome-zarr/)                   | All (see above) |
+| [ome-zarr-py](https://github.com/ome-zarr-py/ome-zarr-py/)                           | All (see above) |
+| [ome-zarr-models-py](https://github.com/ome-zarr-py/ome-zarr-models-py/) | All (see above) |
+| [napari-ome-zarr](https://github.com/ome-zarr-py/napari-ome-zarr/)                   | All (see above) |
 
 ---
 
@@ -159,7 +159,7 @@ under the governance of this charter. When new projects are added:
   ensuring efficient collaboration while maintaining alignment with the broader
   NGFF Project.
 
-This approach ensures that new projects integrate smoothly into the OME-owned
+This approach ensures that new projects integrate smoothly into **OME-Zarr-Py**
 implementations while preserving their existing momentum and expertise.
 
 ## 6. Maintenance of This Document
@@ -173,5 +173,6 @@ This roster is maintained by the project Maintainers and updated as needed to re
 | :-------------- | :----------------------- |
 | Date            | Description              |
 | [Insert Date]   | Initial draft            |
+| Dec 2026        | Scope to ome-zarr-py org |
 
 ---

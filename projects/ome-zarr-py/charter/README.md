@@ -1,35 +1,21 @@
-# Charter for the ome-zarr-py Project Implementations
+# Charter for OME-Zarr-Py
 
 ## Overview
 
-This document formalizes the governance for the **OME-owned implementations**
+This document formalizes the governance for the **OME-Zarr-Py implementation**
 of the **NGFF (Next-Generation File Formats) Project**, an OME Registered
-Project (ORP). The **NGFF Project** encompasses two distinct but closely
-related components:
-
-1. **The NGFF Specification**
-   - The **NGFF Specification** defines the standards, formats, and protocols
-     for next-generation bioimaging data. Its governance is outlined in the
-     [NGFF Editorial Board Charter](https://ngff--559.org.readthedocs.build/rfc/10/index.html),
-     which describes the decision-making process for the specification itself.
-
-2. **OME-Owned Implementations**
-   - The **OME-owned implementations** are software libraries, tools, and
-     applications that enable the adoption and use of the **NGFF
-     Specification**. These implementations are developed and maintained as a
-     unified effort, currently focused on Python-based tools but with the
-     flexibility to expand to other programming languages or platforms in the
-     future. This charter governs the **OME-owned implementations**.
-
-This document outlines the governance structure for the **OME-owned
-implementations**, ensuring alignment with the **NGFF Specification** and the
+Project (ORP). **OME-Zarr-Py** is one of the NGFF implementations consisting of
+software libraries, tools, and applications that enable the adoption and use of
+the **NGFF Specification**. These Python resources are developed and maintained
+as a unified effort. This document outlines the governance structure for **OME-Zarr-Py**,
+ensuring alignment with the **NGFF Specification** and the
 broader OME ecosystem while providing flexibility for future growth.
 
 ---
 
 ## Aspiration to Completeness
 
-The **OME-owned implementations** aspire to support every feature laid out by
+**OME-Zarr-Py** aspires to support every feature laid out by
 the **core NGFF Specification document**. The **Maintainers** and members of
 the **Project Steering Committee (PSC)** will meet periodically to review
 progress, ensure alignment with the **NGFF Specification**, and address any
@@ -41,14 +27,15 @@ gaps or challenges in achieving this goal.
 
 ### Users
 
-Users are members of the community who utilize the **OME-owned
-implementations** of the **NGFF Project**. Their contributions—such as
-providing feedback, reporting bugs, and evangelizing the project—are essential
-for shaping the purpose and direction of the implementations.
+Users are members of the community who utilize the **OME-Zarr-Py**. Their
+contributions—such as providing feedback, reporting bugs, and evangelizing the
+project—are essential for shaping the purpose and direction of the
+implementations.
 
 ### Contributors
 
-Contributors are community members who engage directly with the **OME-owned implementations** in concrete ways, such as:
+Contributors are community members who engage directly with the **OME-Zarr-Py**
+in concrete ways, such as:
 
 - Proposing, discussing, or reviewing changes to code, documentation, or specifications via pull requests.
 - Reporting issues through public channels.
@@ -71,13 +58,13 @@ submitting contributions.
 ### Function
 
 The **Project Steering Committee (PSC)** serves as the governing body for the
-**OME-owned implementations** of the **NGFF Project**. It:
+**OME-Zarr-Py**. It:
 
 - Ensures alignment with the **NGFF Specification** and the broader OME ecosystem.
 - Resolves conflicts or issues related to the implementations.
 - Approves the addition of new repositories or projects.
 - Manages administrative actions (e.g., adding/removing members) at the **project level**.
-- Meets periodically to review the status of the **OME-owned implementations**
+- Meets periodically to review the status of the **OME-Zarr-Py**
   as **complete implementations** and ensure progress toward supporting all
   features of the **NGFF Specification**.
 
@@ -85,21 +72,21 @@ The **Project Steering Committee (PSC)** serves as the governing body for the
 
 - The **PSC** is self-governing, and its membership is not overseen by the OME Management Group (OMG).
 - The **PSC** may intervene in decisions if they conflict with the broader **NGFF Project** or OME ecosystem.
-- The **PSC** ensures that the **OME-owned implementations** remain compatible
+- The **PSC** ensures that **OME-Zarr-Py** remains compatible
   with the **NGFF Specification**, but does not coordinate directly with the
   **NGFF Editorial Board** for day-to-day operations or governance.
 
 ### Membership
 
-- **Merit-Based**: Any contributor to the **OME-owned implementations** is eligible to join the **PSC**.
+- **Merit-Based**: Any contributor to **OME-Zarr-Py** is eligible to join the **PSC**.
 - **Nomination**: Existing **PSC** members can nominate new members based on
-  sustained, quality contributions to the **OME-owned implementations**.
+  sustained, quality contributions to **OME-Zarr-Py**.
   Approval is subject to vote by the existing **PSC** (ideally consensus, but
   at minimum majority approval).
 - **Removal**: Inactive members can be removed via a majority vote of the existing **PSC**.
 
-The **PSC** is currently defined as anyone with a `Maintainer` role in the
-**OME-owned implementations** as defined in the [NGFF Project roster](../roster/).
+The **PSC** is currently defined as anyone with a `Maintainer` role in
+**OME-Zarr-Py** as defined in the [NGFF Project roster](../roster/).
 
 ### PSC Chair
 - The **Chair** acts as a coordinator and facilitator for the **PSC**.
@@ -112,15 +99,15 @@ The **PSC** is currently defined as anyone with a `Maintainer` role in the
 
 ## Relationship to NGFF and OME Governance
 
-The **OME-owned implementations** operate as part of the **NGFF Project**, an
-[OME Registered Project (ORP)](../../README.md). They align with the broader
+**OME-Zarr-Py** operates as part of the **NGFF Project**, an
+[OME Registered Project (ORP)](../../README.md). It aligns with the broader
 governance framework of the **NGFF Project** and the OME ecosystem.
 
 - The implementations contribute to and are supported by the **NGFF Project** and OME ecosystem.
 - Coordination with the **NGFF PSC** and OME Management Group (OMG) occurs as needed.
 - The implementations follow shared principles for openness, contribution, and sustainability.
 
-The OME management group (OMG) provides oversight and strategic direction for the **OME-owned implementations** and the broader **NGFF Project**.
+The OME management group (OMG) provides oversight and strategic direction for **OME-Zarr-Py** and the broader **NGFF Project**.
 The OMG may provide additional steering by vetoing or reverse assignments to the **PSC** or project decisions as deemed necessary.
 
 ---
@@ -166,34 +153,27 @@ disagreements. However, the final decision rests with the **PSC**.
 
 ## Code of Conduct
 
-As an OME Registered Project, the **OME-owned implementations** of the **NGFF
+As an OME Registered Project, **OME-Zarr-Py** of the **NGFF
 Project** adhere to the OME Project's [Code of Conduct](../../../code-of-conduct/). Contributors and community members are
 expected to comply with OME's [third-party contribution and communication policy](https://ome-contributing.readthedocs.io/en/latest/third-party-policy.html).
 
 ---
 
-## Current Implementations
+## Python repositories
 
-The **OME-owned implementations** contain the following subgroups:
+**OME-Zarr-Py** focuses on Python-based tools and libraries that support the **NGFF Specification**. These include:
 
-### OME-Zarr in Python
-
-The subgroup focuses on Python-based tools and libraries that support the **NGFF Specification**. These include:
-
-- [ome-zarr-py](https://github.com/ome/ome-zarr-py/)
-- [ome-zarr-models-py](https://github.com/ome-zarr-models/ome-zarr-models-py/)
-- [napari-ome-zarr](https://github.com/ome/napari-ome-zarr/)
-
-Additional implementations in other programming languages or platforms may be added in the future,
-subject to approval by the **PSC**.
+- [ome-zarr-py](https://github.com/ome-zarr-py/ome-zarr-py/)
+- [ome-zarr-models-py](https://github.com/ome-zarr-py/ome-zarr-models-py/)
+- [napari-ome-zarr](https://github.com/ome-zarr-py/napari-ome-zarr/)
 
 ---
 
 ## Relationship to the NGFF Specification
 
-The **OME-owned implementations** of the **NGFF Project** must align with the
+**OME-Zarr-Py** of the **NGFF Project** must align with the
 **NGFF Specification**, which is governed by the [NGFF Editorial
-Board](https://ngff--559.org.readthedocs.build/rfc/10/index.html). The **PSC**
+Board](https://ngff.openmicroscopy.org/rfc/10/). The **PSC**
 is responsible for ensuring that the implementations remain compatible with the
 **NGFF Specification**. However, the **OME-owned implementations** operate
 independently of the **Editorial Board** and do not coordinate with it for
