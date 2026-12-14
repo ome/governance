@@ -118,8 +118,9 @@ will be defined and refined over time, based on community needs and experience.
 Participants upon taking on a formal OME role acknowledge this agreement in
 writing as a shared understanding of expectations and responsibilities. The
 individuals listed below have indicated their support for and participation in
-the OME governance framework either by opening a PR against this repository
-or by contacting management-group@openmicroscopy.org.
+the OME governance framework either by opening a PR against
+[this repository](https://github.com/ome/governance/) or by contacting
+[management-group@openmicroscopy.org](mailto:management-group@openmicroscopy.org).
 
 Each signatory is associated with the specific version of the Agreement that
 was reviewed and signed. Subsequent modifications to the Agreement do not alter
@@ -130,7 +131,7 @@ previously recorded signatures.
 | Josh Moore | German BioImaging e.V. / Image Cooperative Ltd. | 1.0               | 2026-12-15  |
 |            |                                                 |                   |             |
 
-## **8. Agreement Versions**
+## **7. Agreement Versions**
 
 7.1. This document is expected to evolve alongside the OME governance model.
 
