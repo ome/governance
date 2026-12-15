@@ -131,15 +131,15 @@ previously recorded signatures.
 | Josh Moore | German BioImaging e.V. / Image Cooperative Ltd. | 1.0               | 2026-12-15  |
 |            |                                                 |                   |             |
 
-## **7. Agreement Versions**
+## **8. Agreement Versions**
 
-7.1. This document is expected to evolve alongside the OME governance model.
+8.1. This document is expected to evolve alongside the OME governance model.
 
-7.2. Revisions may be proposed by any participating member or group submitted
+8.2. Revisions may be proposed by any participating member or group submitted
 to the OMG for adoption through the decision-making processes defined in the
 OMG charter.
 
-7.3 Version history
+8.3 Version history
 
 | ** Version**    | **Date**                             | **Description**                      |
 | :-------------- | :----------------------------------- | :----------------------------------- |
