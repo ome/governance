@@ -40,7 +40,6 @@ This role reflects consistent contribution and familiarity with project practice
 **Current Core Dev Members:**
 
 - [Jean-Marie Burel (University of Dundee)](https://github.com/jburel)
-- [Kevin Kozlowski (Glencoe Software)](https://github.com/kkoz)
 - [Dominik Lindner (University of Dundee)](https://github.com/dominikl)
 - [Will Moore (University of Dundee)](https://github.com/will-moore)
 - [Petr Walczysko (University of Dundee)](https://github.com/pwalczysko)
