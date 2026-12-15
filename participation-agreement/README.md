@@ -120,7 +120,7 @@ writing as a shared understanding of expectations and responsibilities. The
 individuals listed below have indicated their support for and participation in
 the OME governance framework either by opening a PR against
 [this repository](https://github.com/ome/governance/) or by contacting
-[management-group@openmicroscopy.org](mailto:management-group@openmicroscopy.org).
+[ome-management-group@openmicroscopy.org](mailto:ome-management-group@openmicroscopy.org).
 
 Each signatory is associated with the specific version of the Agreement that
 was reviewed and signed. Subsequent modifications to the Agreement do not alter
