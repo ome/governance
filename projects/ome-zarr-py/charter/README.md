@@ -122,7 +122,7 @@ The **PSC** is currently defined as anyone with a `Maintainer` role in
 ## Relationship to NGFF and OME Governance
 
 **OME-Zarr-Py** operates as part of the **NGFF Project**, an
-[OME Registered Project (ORP)](../../README.md). It aligns with the broader
+[OME Registered Project (ORP)](../../). It aligns with the broader
 governance framework of the **NGFF Project** and the OME ecosystem.
 
 - The implementations contribute to and are supported by the **NGFF Project** and OME ecosystem.

@@ -66,11 +66,11 @@ Management Committee (PMC) in an Apache-governed project.
   accepting or rejecting pull requests, and managing administrative actions
   within the project's repositories (e.g. adding/removing members). The PSC
   is currently defined as anyone with a `Maintainer` role as defined in the
-  [OMERO.web roster](../roster/README.md).
+  [OMERO.web roster](../roster/).
 - Authority: The PSC is self-governing and its membership is not overseen by
   the OME Management Group (OMG). The PSC
   is currently defined as anyone with a `Maintainer` role as defined in the
-  [OMERO.web roster](../roster/README.md).
+  [OMERO.web roster](../roster/).
 - Membership is Merit-Based: Any contributor is eligible to join the PSC.
   - Nomination: Existing PSC members can nominate new members. Nominations must
     be based on clear evidence of sustained, quality contribution to the
