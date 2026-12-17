@@ -51,31 +51,46 @@ mechanisms (e.g., rotation, terms) may be introduced as needed.
 Individuals in formal roles are expected to demonstrate:
 
 3.1. **Active Engagement**
-Regularly participate in discussions, reviews, and decision-making processes relevant to their role.
+
+Regularly participate in discussions, reviews, and decision-making processes
+relevant to their role.
 
 3.2. **Stewardship**
-Act in the long-term interest of the OME ecosystem, prioritizing stability, interoperability, and community benefit over individual or institutional interests.
+
+Act in the long-term interest of the OME ecosystem, prioritizing stability,
+interoperability, and community benefit over individual or institutional
+interests.
 
 3.3. **Collaboration**
-Work constructively with other contributors and groups, including across projects and institutions.
+
+Work constructively with other contributors and groups, including across
+projects and institutions.
 
 3.4. **Responsiveness**
-Provide timely feedback on issues, proposals, and reviews, or communicate clearly when unavailable.
+
+Provide timely feedback on issues, proposals, and reviews, or communicate
+clearly when unavailable.
 
 3.5. **Transparency**
-Contribute to open processes wherever possible, including public discussions, documented decisions, and accessible governance practices.
+
+Contribute to open processes wherever possible, including public discussions,
+documented decisions, and accessible governance practices.
 
 ## **4. Decision-Making**
 
-4.1. Decision-making processes are defined by the relevant body (e.g., OMG, Editorial Boards, ORP maintainers), generally aiming for **consensus**.
+4.1. Decision-making processes are defined by the relevant body (e.g., OMG,
+Editorial Boards, ORP maintainers), generally aiming for **consensus**.
 
-4.2. Where consensus cannot be reached, lightweight voting or escalation mechanisms may be used, as defined by the respective group.
+4.2. Where consensus cannot be reached, lightweight voting or escalation
+mechanisms may be used, as defined by the respective group.
 
-4.3. Individuals are expected to participate in decision-making in good faith and with respect for differing perspectives.
+4.3. Individuals are expected to participate in decision-making in good faith
+and with respect for differing perspectives.
 
 ## **5. Scope of Responsibility**
 
-5.1. Individuals act as **stewards of shared infrastructure**, including software, specifications, and community processes.
+5.1. Individuals act as **stewards of shared infrastructure**, including
+software, specifications, and community processes.
 
 5.2. Responsibilities may include:
 
@@ -84,53 +99,50 @@ Contribute to open processes wherever possible, including public discussions, do
 - Supporting users and contributors
 - Act as a representative of OME in collaborations and external interactions
 
-5.3. Roles are **responsibility-bearing, not purely honorary**; continued participation implies ongoing engagement.
+5.3. Roles are **responsibility-bearing, not purely honorary**; continued
+participation implies ongoing engagement.
 
 ## **6. Changes in Participation**
 
-6.1. Individuals may step down from their role at any time by notifying the relevant group.
+6.1. Individuals may step down from their role at any time by notifying the
+relevant group.
 
-6.2. If an individual becomes inactive or unable to fulfill expectations, responsibilities may be reassigned to ensure continuity.
+6.2. If an individual becomes inactive or unable to fulfill expectations,
+responsibilities may be reassigned to ensure continuity.
 
-6.3. Mechanisms for onboarding new participants and offboarding existing ones will be defined and refined over time, based on community needs and experience.
+6.3. Mechanisms for onboarding new participants and offboarding existing ones
+will be defined and refined over time, based on community needs and experience.
 
 ## **7. Acknowledgement**
 
 Participants upon taking on a formal OME role acknowledge this agreement in
 writing as a shared understanding of expectations and responsibilities. The
 individuals listed below have indicated their support for and participation in
-the OME governance framework by signing a specific version of the OME
-Agreement.
+the OME governance framework either by opening a PR against
+[this repository](https://github.com/ome/governance/) or by contacting
+[ome-management-group@openmicroscopy.org](mailto:ome-management-group@openmicroscopy.org).
 
-To become a signatory, please:
-
-1. Obtain a copy of the Agreement corresponding to the version or commit identifier listed below.
-1. Print and sign the document.
-1. Submit a scanned copy of the signed signature page to agreement@openmicroscopy.org.
-
-Each signature is associated with the specific version of the Agreement that
+Each signatory is associated with the specific version of the Agreement that
 was reviewed and signed. Subsequent modifications to the Agreement do not alter
 previously recorded signatures.
 
-| Name | Affiliation (optional) | Agreement Version | Date Signed |
-| ---- | ---------------------- | ----------------- | ----------- |
-|      |                        |                   |             |
-|      |                        |                   |             |
+| Name       | Affiliation (optional)                          | Agreement Version | Date Signed |
+| ---------- | ----------------------------------------------- | ----------------- | ----------- |
+| Josh Moore | German BioImaging e.V. / Image Cooperative Ltd. | 1.0               | 2026-12-15  |
+|            |                                                 |                   |             |
 
-## **8. Evolution of the Agreement**
+## **8. Agreement Versions**
 
-7.1. This document is expected to evolve alongside the OME governance model.
+8.1. This document is expected to evolve alongside the OME governance model.
 
-7.2. Revisions may be proposed by any participating member or group submitted
+8.2. Revisions may be proposed by any participating member or group submitted
 to the OMG for adoption through the decision-making processes defined in the
 OMG charter.
 
-| Version history |                                |
-| :-------------- | :----------------------------- |
-| Date            | ![No type][image1] Description |
-| April 2026      | Original proposal              |
-| June 2026       | Refinement after review        |
-|                 |                                |
-|                 |                                |
+8.3 Version history
 
-[image1]: data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAQAQMAAAAs1s1YAAAABlBMVEUAAABER0byc6G0AAAAAXRSTlMAQObYZgAAAB9JREFUeF5jYEAD9h8YmEA0MwOYZmSWWQjhs4H56BgAT4ECDeGaeV4AAAAASUVORK5CYII=
+| ** Version**    | **Date**                             | **Description**                      |
+| :-------------- | :----------------------------------- | :----------------------------------- |
+| 0.1             | April 2026                           | Original proposal                    |
+| 0.2             | June 2026                            | Refinement after review              |
+| 0.3             | Dec 2026                             | Correct participation agreement (#2) |

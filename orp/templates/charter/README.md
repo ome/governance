@@ -13,6 +13,16 @@ Projects are encouraged to start with this template and adapt it to their
 needs. Projects may deviate from this template for good reasons; we suggest
 starting here and evolving as the project matures.
 
+## Scope of the Project
+
+- **Primary focus:** [1–2 lines]
+- **Key responsibilities:**
+  - [Responsibility 1]
+  - [Responsibility 2]
+  - [Responsibility 3]
+- **Out of scope (if needed):**
+  - [Clarify boundaries to avoid ambiguity]
+
 ## **Roles and Responsibilities**
 
 ### **Users**
